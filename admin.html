@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | BioEnviro 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-body">
+  <main class="admin-wrap">
+    <a class="admin-back" href="/">Back to Website</a>
+    <h1>BioEnviro 2026 Admin Dashboard</h1>
+    <p>Manage registrations, update approval status, and export filtered CSV reports.</p>
+
+    <section id="admin-login-card" class="admin-controls card">
+      <h2>Admin Login</h2>
+      <label for="admin-key">Admin Key</label>
+      <input id="admin-key" type="password" placeholder="Enter ADMIN_KEY" />
+      <div class="admin-actions">
+        <button id="login-btn" class="btn btn-primary" type="button">Login</button>
+      </div>
+      <p id="admin-status" class="form-status" aria-live="polite"></p>
+    </section>
+
+    <section id="admin-panel" class="hidden">
+      <section class="admin-controls card">
+        <h2>Filters and Actions</h2>
+        <div class="filter-grid">
+          <div>
+            <label for="status-filter">Status</label>
+            <select id="status-filter">
+              <option value="">All</option>
+              <option value="pending">Pending</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+            </select>
+          </div>
+          <div>
+            <label for="category-filter">Category Contains</label>
+            <input id="category-filter" type="text" placeholder="e.g. Faculty" />
+          </div>
+          <div>
+            <label for="from-filter">From Date</label>
+            <input id="from-filter" type="date" />
+          </div>
+          <div>
+            <label for="to-filter">To Date</label>
+            <input id="to-filter" type="date" />
+          </div>
+        </div>
+        <div class="admin-actions">
+          <button id="load-btn" class="btn btn-primary" type="button">Load Registrations</button>
+          <button id="download-btn" class="btn btn-secondary" type="button">Download Filtered CSV</button>
+          <button id="logout-btn" class="btn btn-secondary" type="button">Logout</button>
+        </div>
+        <p id="admin-count" class="admin-count"></p>
+      </section>
+
+      <section class="card table-card">
+        <div class="table-scroll">
+          <table id="registrations-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Category</th>
+                <th>Attendance</th>
+                <th>Presentation</th>
+                <th>Payment Mode</th>
+                <th>Payment Ref</th>
+                <th>Status</th>
+                <th>Institution</th>
+                <th>Country</th>
+                <th>Submitted</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="registrations-body">
+              <tr>
+                <td colspan="12">No data loaded yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

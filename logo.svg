@@ -1,0 +1,13 @@
+﻿<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BioEnviro 2026 Logo</title>
+  <desc id="desc">Green circular logo with a leaf and water-wave motif representing biodiversity and sustainability.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#32a05a"/>
+      <stop offset="100%" stop-color="#11663c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="58" fill="url(#g)"/>
+  <path d="M64 27c18 0 33 15 33 33 0 15-10 29-24 33 4-5 6-11 6-17 0-16-13-29-29-29-6 0-12 2-17 6 5-14 18-26 31-26z" fill="#e7f7ec"/>
+  <path d="M30 82c10-7 19-10 34-10s24 3 34 10" fill="none" stroke="#d5f0de" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+﻿{
+  "name": "bioenviro-2026-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conference website with backend registration API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}

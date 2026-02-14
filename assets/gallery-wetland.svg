@@ -1,0 +1,49 @@
+﻿<svg width="1000" height="700" viewBox="0 0 1000 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Wetland Ecology</title>
+  <desc id="d">Bright wetland scene with reflective water and reeds.</desc>
+  <defs>
+    <linearGradient id="wsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bff3ff"/>
+      <stop offset="100%" stop-color="#e6fff2"/>
+    </linearGradient>
+    <linearGradient id="bank" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#39cf7a"/>
+      <stop offset="100%" stop-color="#11663c"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b9f1ff"/>
+      <stop offset="100%" stop-color="#49bcd8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="700" fill="url(#wsky)"/>
+
+  <path d="M0 430C190 350 380 370 540 445C710 525 870 520 1000 470V700H0Z" fill="url(#bank)"/>
+  <path d="M85 700C140 565 300 450 505 410C690 375 845 400 955 505C820 540 690 600 610 700Z" fill="url(#water)" opacity="0.97"/>
+
+  <g opacity="0.5">
+    <path d="M205 700C255 585 355 510 520 468" stroke="#7fe2f3" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M285 700C330 610 420 545 560 510" stroke="#7fe2f3" stroke-width="8" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <g fill="#0f6d3f" opacity="0.9">
+    <rect x="130" y="365" width="10" height="120" rx="4"/>
+    <rect x="155" y="350" width="10" height="140" rx="4"/>
+    <rect x="180" y="370" width="10" height="120" rx="4"/>
+    <rect x="720" y="375" width="10" height="120" rx="4"/>
+    <rect x="745" y="360" width="10" height="140" rx="4"/>
+    <rect x="770" y="380" width="10" height="120" rx="4"/>
+  </g>
+
+  <g fill="#11663c" opacity="0.55">
+    <circle cx="420" cy="560" r="18"/>
+    <circle cx="455" cy="585" r="14"/>
+    <circle cx="520" cy="570" r="16"/>
+    <circle cx="605" cy="600" r="12"/>
+  </g>
+
+  <g fill="none" stroke="#0a3f26" stroke-width="6" stroke-linecap="round" opacity="0.55">
+    <path d="M670 170c12-10 26-10 38 0"/>
+    <path d="M710 170c12-10 26-10 38 0"/>
+  </g>
+</svg>

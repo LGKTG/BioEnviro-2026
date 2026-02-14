@@ -1,0 +1,71 @@
+﻿<svg width="1400" height="900" viewBox="0 0 1400 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">BioEnviro Hero Landscape</title>
+  <desc id="d">Vivid stylized landscape with layered green hills, river and sun glow.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bff3ff"/>
+      <stop offset="55%" stop-color="#d8ffe1"/>
+      <stop offset="100%" stop-color="#f8fffb"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fff6b0" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#ffe66b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffe66b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69d88f"/>
+      <stop offset="100%" stop-color="#2e8e5a"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#37c871"/>
+      <stop offset="100%" stop-color="#1a7b49"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1fb562"/>
+      <stop offset="100%" stop-color="#11663c"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b9f1ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6fd1ea" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="matrix"
+        values="0 0 0 0 0.10
+                0 0 0 0 0.16
+                0 0 0 0 0.12
+                0 0 0 0.14 0" />
+    </filter>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#sky)"/>
+  <circle cx="1130" cy="160" r="170" fill="url(#sun)"/>
+  <circle cx="1130" cy="160" r="72" fill="#fff2a8"/>
+
+  <g opacity="0.65">
+    <path d="M160 175c60-40 150-35 210 12c35-28 90-30 132-4c54-30 124-20 156 20c40-8 75 2 98 22c-205 48-406 54-596-50z" fill="#ffffff"/>
+    <path d="M760 210c52-32 124-28 173 10c30-20 74-22 109-3c41-22 96-14 122 15c34-5 62 3 82 18c-168 36-329 42-486-40z" fill="#ffffff"/>
+  </g>
+
+  <path d="M0 520C190 420 360 420 540 520C720 620 910 610 1080 515C1195 450 1310 450 1400 500V900H0Z" fill="url(#hillFar)"/>
+  <path d="M0 610C220 500 450 515 650 620C850 725 1065 715 1245 610C1300 575 1360 565 1400 570V900H0Z" fill="url(#hillMid)"/>
+  <path d="M0 700C240 585 510 610 720 710C930 810 1170 800 1400 680V900H0Z" fill="url(#hillNear)"/>
+
+  <path d="M575 900C615 745 755 615 955 545C900 665 860 790 875 900Z" fill="url(#river)"/>
+  <path d="M610 900C640 795 740 680 890 610" stroke="#48bcd8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.85"/>
+
+  <g fill="#0f5733" opacity="0.75">
+    <path d="M120 735c14-44 44-76 74-92c26 18 42 54 52 92z"/>
+    <path d="M250 748c12-38 36-65 60-79c22 14 38 43 46 79z"/>
+    <path d="M1110 760c16-52 50-88 85-108c30 22 49 63 61 108z"/>
+    <path d="M1230 770c10-32 30-56 50-68c18 12 31 37 38 68z"/>
+  </g>
+
+  <g fill="none" stroke="#0a3f26" stroke-width="6" stroke-linecap="round" opacity="0.7">
+    <path d="M680 210c12-10 26-10 38 0"/>
+    <path d="M720 210c12-10 26-10 38 0"/>
+    <path d="M760 210c12-10 26-10 38 0"/>
+  </g>
+
+  <rect width="1400" height="900" filter="url(#grain)" opacity="0.28"/>
+</svg>
